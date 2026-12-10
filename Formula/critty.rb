@@ -9,7 +9,7 @@ class Critty < Formula
   depends_on "go" => :build
 
   def install
-    ldflags = "-s -w -X github.com/crittylabs/critty/v2/internal/cli.version=v#{version}"
+    ldflags = "-s -w -X github.com/crittylabs/critty/v3/internal/cli.version=v#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/critty"
     generate_completions_from_executable(bin/"critty", shell_parameter_format: :cobra)
   end
