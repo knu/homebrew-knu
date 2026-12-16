@@ -1,8 +1,8 @@
 class Critty < Formula
   desc "Terminal UI for reviewing code and documents with coding agents"
   homepage "https://github.com/crittylabs/critty"
-  url "https://github.com/crittylabs/critty/archive/refs/tags/v3.3.0.tar.gz"
-  sha256 "1111da70b029309586d58debdca1f9b4dcb8f53cb0ec115f1ed414902e6505e4"
+  url "https://github.com/crittylabs/critty/archive/refs/tags/v3.4.0.tar.gz"
+  sha256 "88943deacdeda497b1a6241ec94be3fd9d89633377735bb68ca296591c1132a6"
   license "MIT"
   head "https://github.com/crittylabs/critty.git", branch: "main"
 
