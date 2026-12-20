@@ -1,15 +1,15 @@
 class Critty < Formula
   desc "Terminal UI for reviewing code and documents with coding agents"
   homepage "https://github.com/crittylabs/critty"
-  url "https://github.com/crittylabs/critty/archive/refs/tags/v3.4.0.tar.gz"
-  sha256 "88943deacdeda497b1a6241ec94be3fd9d89633377735bb68ca296591c1132a6"
+  url "https://github.com/crittylabs/critty/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "2fe4fcc27171f3c8014ee07fad00effd9926333d04bde83cb22232094cdc1bd5"
   license "MIT"
   head "https://github.com/crittylabs/critty.git", branch: "main"
 
   depends_on "go" => :build
 
   def install
-    ldflags = "-s -w -X github.com/crittylabs/critty/v3/internal/cli.version=v#{version}"
+    ldflags = "-s -w -X github.com/crittylabs/critty/v4/internal/cli.version=v#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/critty"
     generate_completions_from_executable(bin/"critty", shell_parameter_format: :cobra)
   end
