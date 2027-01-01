@@ -1,11 +1,11 @@
 cask "voicevox-engine" do
-  version "0.26.2"
+  version "0.27.0"
 
   on_macos do
     arch arm: "arm64", intel: "x64"
 
-    sha256 arm:   "60aa5610682960aa74e4f1abc17a1d014c67cd569f116a37e65e6ed0bf6eb1fd",
-           intel: "61fc1ce075f190605016c543c9ca3e1e1b4cd0481d6d2407d050f15bfc1fee9f"
+    sha256 arm:   "0318e94a5d127f8c080dfd0b711c34686248b52c0521ed16aa8d0c1151d82e18",
+           intel: "7e483fda19f689d5191f3f23a1581f842eadd01ff9d63c826121b18858933b07"
 
     url "https://github.com/VOICEVOX/voicevox_engine/releases/download/#{version}/voicevox_engine-macos-#{arch}-#{version}.7z.001"
 
