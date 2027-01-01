@@ -1,6 +1,6 @@
 cask "shogihome" do
-  version "1.30.0"
-  sha256 "db92a1a0dae98252b5eaf336ffa9a2214d8eafaf28a948799026bbc1f176f9cc"
+  version "1.31.0"
+  sha256 "85906ab249396cf29944d4b7e5ece6f392986d1280eff0893d30cbcca3f539fd"
 
   url "https://github.com/sunfish-shogi/shogihome/releases/download/v#{version}/release-v#{version}-mac.zip"
   name "ShogiHome"
